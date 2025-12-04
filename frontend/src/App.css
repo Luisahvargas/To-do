@@ -1,0 +1,138 @@
+/*Fondo*/
+body {
+  background: linear-gradient(135deg, #e6f0ff, #d4e4ff);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/*Panel izquierdo*/
+.left {
+  width: 35%;
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/*Panel derecho*/
+.right {
+  width: 65%;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/*Inputs*/
+.input {
+  width: 93%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.input-edit {
+  padding: 8px;
+  width: 85%;
+  border-radius: 8px;
+  border: 1px solid #999;
+}
+
+/*Botones*/
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add {
+  width: 90%;
+  margin-top: 10px;
+  margin-left: 17px;
+  background: #007bff;
+  color: white;
+}
+
+.delete { background: #e63946; color: white; }
+.edit { background: #ffbe0b; color: white; }
+.complete { background: #2a9d8f; color: white; }
+.save { background: #06d6a0; color: white; }
+.cancel { background: #6c757d; color: white; }
+
+/*Encabezados*/
+.task-header {
+  display: grid;
+  grid-template-columns: 50% 20% 30%;
+  font-weight: bold;
+  padding: 10px 5px;
+  border-bottom: 2px solid #ccc;
+  margin-bottom: 10px;
+}
+
+/*Tarjetas*/
+.task-card {
+  display: grid;
+  grid-template-columns: 50% 20% 30%;
+  align-items: center;
+  padding: 15px 5px;
+  margin-bottom: 15px;
+  background: #fafafa;
+  border-radius: 10px;
+}
+
+/*Estados*/
+.status-badge {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  width: 110px;
+}
+
+.status-pending {
+  background: #d9534f; 
+}
+
+.status-done {
+  background: #2a9d8f; 
+}
+
+/*Acciones*/
+.task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+/*Alertas*/
+.alert {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.success { background-color: #28a745; }
+.error { background-color: #dc3545; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(10px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
