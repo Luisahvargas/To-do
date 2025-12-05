@@ -1,6 +1,6 @@
 **Descripción del proyecto**
 
-Esta es una aplicación sencilla de gestión de tareas (To-Do App) creada para practicar y evaluar conocimientos básicos de desarrollo Full Stack usando:
+Esta es una aplicación sencilla de gestión de tareas (To-Do App) usando:
 
 Frontend: React
 Backend: Node.js + Express
